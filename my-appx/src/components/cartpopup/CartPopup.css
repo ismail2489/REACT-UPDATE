@@ -1,0 +1,23 @@
+.CartPopup {
+  padding: 30px;
+  background: #fff;
+  border-top: 2px solid #eee;
+}
+.CartPopup ul {
+  list-style: none;
+  padding: 0;
+}
+.CartPopup li {
+  margin: 10px 0;
+}
+.CartPopup button {
+  margin-left: 10px;
+  padding: 4px 8px;
+  background: #e63946;
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+.CartPopup button:hover {
+  background: #d62828;
+}
